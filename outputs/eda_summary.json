@@ -1,0 +1,73 @@
+{
+  "source_file": "raw.csv",
+  "rows_raw": 1477,
+  "columns_raw": [
+    "hum",
+    "mq",
+    "ts",
+    "temp"
+  ],
+  "missing_values_raw": {
+    "hum": 0,
+    "mq": 0,
+    "ts": 0,
+    "temp": 0
+  },
+  "duplicate_rows_raw": 0,
+  "rows_before_cleaning": 1477,
+  "rows_after_dropna": 1477,
+  "rows_after_deduplication": 1477,
+  "rows_cleaned": 1477,
+  "columns_cleaned": [
+    "hum",
+    "mq",
+    "ts",
+    "temp"
+  ],
+  "descriptive_statistics": {
+    "hum": {
+      "count": 1477.0,
+      "mean": 60.1943127962,
+      "std": 1.4359005718,
+      "min": 58.0,
+      "25%": 59.0,
+      "50%": 60.0,
+      "75%": 61.0,
+      "max": 64.0
+    },
+    "mq": {
+      "count": 1477.0,
+      "mean": 224.6899119838,
+      "std": 27.8906835725,
+      "min": 149.0,
+      "25%": 209.0,
+      "50%": 227.0,
+      "75%": 241.0,
+      "max": 308.0
+    },
+    "ts": {
+      "count": 1477.0,
+      "mean": 5153.4576844956,
+      "std": 2249.3531696872,
+      "min": 1261.0,
+      "25%": 3207.0,
+      "50%": 5153.0,
+      "75%": 7099.0,
+      "max": 9046.0
+    },
+    "temp": {
+      "count": 1477.0,
+      "mean": 20.8740690589,
+      "std": 0.3318838862,
+      "min": 20.0,
+      "25%": 21.0,
+      "50%": 21.0,
+      "75%": 21.0,
+      "max": 21.0
+    }
+  },
+  "notes": [
+    "Kolom mq merupakan nilai pembacaan sensor gas, bukan konsentrasi polutan terkalibrasi.",
+    "Kolom ts dipertahankan sebagai penanda numerik; tidak diubah menjadi tanggal kalender."
+  ]
+}
